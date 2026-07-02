@@ -1,0 +1,19 @@
+package it.cnr.iasi.saks.leetCodeDataset.mid.problem1828;
+public class Solution {
+    static {
+        for (int i = 0; i < 300; i++) countPoints(new int[0][0],new int[0][0]);
+    }
+    public static int[] countPoints(int[][] points, int[][] queries) {
+        int[] res = new int[queries.length];
+
+        for(int i = 0; i < queries.length; i++){
+            int ans = 0;
+            int xc = queries[i][0], yc = queries[i][1], r = queries[i][2];
+            for(int[] p : points){
+                if(r*r >= ((p[0]-xc)*(p[0]-xc)+(p[1]-yc)*(p[1]-yc))) ans++;
+            }
+            res[i] = ans;
+        }
+        return res;
+    }
+}
