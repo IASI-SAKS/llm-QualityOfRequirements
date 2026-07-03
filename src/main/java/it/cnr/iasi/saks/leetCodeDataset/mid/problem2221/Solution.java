@@ -1,10 +1,10 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2221;
 public class Solution {
-    public int triangularSum(int[] nums) {
+    public int triangularSum(int[] nums) { // Focal Method
         return find(nums,nums.length);
     }
     
-    public int find(int[] a, int n){
+    private int find(int[] a, int n){
         if(n == 1)
             return a[0];
             

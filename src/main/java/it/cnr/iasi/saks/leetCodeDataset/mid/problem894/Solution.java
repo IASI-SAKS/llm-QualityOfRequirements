@@ -14,7 +14,7 @@ import java.util.Iterator;
 import java.util.List;
 
 public class Solution {
-  public TreeNode clone(TreeNode tree)  {
+  private TreeNode clone(TreeNode tree)  {
     if (null == tree)
     {
       return null;
@@ -26,7 +26,7 @@ public class Solution {
     return new_tree;
   }
   
-  public List<TreeNode> allPossibleFBT(int N) {
+  public List<TreeNode> allPossibleFBT(int N) { // Focal Method
     List<TreeNode> ret = new ArrayList<TreeNode>();
     if (1 == N) {
       ret.add(new TreeNode(0));

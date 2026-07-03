@@ -9,13 +9,13 @@ public class Solution {
     
     int sum = 0;
     
-    public int sumEvenGrandparent(TreeNode root) {
+    public int sumEvenGrandparent(TreeNode root) { // Focal Method
         
         dfs(root, null, null);
         return sum;
     }
     
-    public void dfs(TreeNode root, TreeNode parent, TreeNode gparent) {
+    private void dfs(TreeNode root, TreeNode parent, TreeNode gparent) {
         if (root == null) return;
         
         if (gparent != null && gparent.val % 2 == 0) {

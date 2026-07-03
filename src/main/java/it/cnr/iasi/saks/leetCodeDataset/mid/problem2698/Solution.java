@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2698;
 public class Solution {
-    public int punishmentNumber(int n) {
+    public int punishmentNumber(int n) { // Focal Method
         //to store punishment number
         int punishmentNum = 0;
 
@@ -17,7 +17,7 @@ public class Solution {
         return punishmentNum;
 
     }
-    public boolean canPartition(int num, int target){
+    private boolean canPartition(int num, int target){
         //invalid
         if(num < target || target < 0)
           return false;

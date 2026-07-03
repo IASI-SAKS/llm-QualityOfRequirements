@@ -1,11 +1,11 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1415;
 public class Solution {
     int n2;
-    public String getHappyString(int n, int k) {
+    public String getHappyString(int n, int k) { // Focal Method
         n2 = n;
         return dfs(new StringBuilder(), n, k);
     }
-    public String dfs(StringBuilder prefix, int n, int k){
+    private String dfs(StringBuilder prefix, int n, int k){
         if (n == 0)
             return prefix.toString();
         for (char c = 'a'; c <= 'c'; c++) {

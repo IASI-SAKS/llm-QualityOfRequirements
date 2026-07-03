@@ -43,7 +43,7 @@ public class Solution {
     This additional method has been developed by looking at the other implementations of the solution in C++ and Python3.
 **/
 
-    public List<String> validStrings(int n) {
+    public List<String> validStrings(int n) { // Focal Method
         String a = "0", b = "1";
         ans.clear();
         f(0, new StringBuilder(a), n);

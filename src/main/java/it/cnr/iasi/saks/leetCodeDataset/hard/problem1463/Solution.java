@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.hard.problem1463;
 public class Solution {
-    public int cherryPickup(int[][] grid) {
+    public int cherryPickup(int[][] grid) { // Focal Method
         int dir[] = new int[]{-1, 0, 1};
 
         int row = grid.length;
@@ -43,7 +43,7 @@ public class Solution {
         return max;
     }
 
-    public boolean inRange(int val, int limit){
+    private boolean inRange(int val, int limit){
         return 0 <= val && val < limit;
     }
 }

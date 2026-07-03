@@ -13,7 +13,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class Solution {
-    public List<List<String>> solveNQueens(int n) {
+    public List<List<String>> solveNQueens(int n) { // Focal Method
         char board[][] = new char[n][n];
         for(char i[] : board)
             Arrays.fill(i, '.');
@@ -21,7 +21,7 @@ public class Solution {
         dfs(0, board, res);
         return res;
     }
-    public void dfs(int col, char board[][], List<List<String>> res){
+    private void dfs(int col, char board[][], List<List<String>> res){
         if(col == board.length){
             res.add(counter(board));
             return;
@@ -35,7 +35,7 @@ public class Solution {
             }
         }
     }
-    public boolean isSafe(char board[][], int row, int col){
+    private boolean isSafe(char board[][], int row, int col){
         int dupRow = row;
         int dupCol = col;
         
@@ -59,7 +59,7 @@ public class Solution {
         }
         return true;
     }
-    public List<String> counter(char board[][]){
+    private List<String> counter(char board[][]){
         List<String> res = new ArrayList<>();
         for(int i = 0; i < board.length; i++){
             String s = new String(board[i]);

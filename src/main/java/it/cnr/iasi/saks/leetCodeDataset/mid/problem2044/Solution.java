@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2044;
 public class Solution {
-    public void backtrack(int[] nums, int index, int currentOR, int maxOR, int[] count) {
+    private void backtrack(int[] nums, int index, int currentOR, int maxOR, int[] count) {
         if (currentOR == maxOR) {
             count[0]++;
         }
@@ -10,7 +10,7 @@ public class Solution {
         }
     }
 
-    public int countMaxOrSubsets(int[] nums) {
+    public int countMaxOrSubsets(int[] nums) { // Focal Method
         int maxOR = 0;
 
         // Step 1: Compute the maximum OR
