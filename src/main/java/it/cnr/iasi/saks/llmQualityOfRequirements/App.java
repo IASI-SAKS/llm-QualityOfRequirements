@@ -1,4 +1,4 @@
-package it.cnr.iasi.saks.llmRequirementsQuality;
+package it.cnr.iasi.saks.llmQualityOfRequirements;
 
 /**
  * Hello world!
