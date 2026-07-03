@@ -15,7 +15,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Solution {
-    public int[][] buildMatrix(int k, int[][] rowConditions, int[][] colConditions) {
+    public int[][] buildMatrix(int k, int[][] rowConditions, int[][] colConditions) { // Focal Method
         List<Integer>[] rowGraph = new ArrayList[k + 1]; 
         for(int i = 1 ; i < rowGraph.length; i ++) {
             rowGraph[i] = new ArrayList();
@@ -73,7 +73,7 @@ public class Solution {
 
     }
 
-    public boolean topSort(List<Integer>[] graph, int node, int[] visited, Deque<Integer> queue){
+    private boolean topSort(List<Integer>[] graph, int node, int[] visited, Deque<Integer> queue){
         if(visited[node] == 2) {
             return false;
         }

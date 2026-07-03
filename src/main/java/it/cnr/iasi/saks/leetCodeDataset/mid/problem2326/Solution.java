@@ -20,7 +20,7 @@ import java.util.Arrays;
  * }
  */
 public class Solution {
-    public int[][] spiralMatrix(int rows, int columns, ListNode head) {
+    public int[][] spiralMatrix(int rows, int columns, ListNode head) { // Focal Method
         int[][] matrix = new int[rows][];
         for (int i = 0; i < rows; i++) {
             matrix[i] = new int [columns];

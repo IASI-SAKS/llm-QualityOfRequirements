@@ -9,7 +9,7 @@ package it.cnr.iasi.saks.leetCodeDataset.hard.problem1402;
 import java.util.Arrays;
 
 public class Solution {
-    public int maxSatisfaction(int[] satisfaction) {
+    public int maxSatisfaction(int[] satisfaction) { // Focal Method
         Arrays.sort(satisfaction);
         int n = satisfaction.length;
         int presum = 0, res = 0;

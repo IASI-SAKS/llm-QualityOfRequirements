@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-    public List<List<Integer>> subsets(int[] nums) {
+    public List<List<Integer>> subsets(int[] nums) { // Focal Method
         List<List<Integer>> result = new ArrayList<>();
         backtrack(nums, 0, new ArrayList<>(), result);
         return result;

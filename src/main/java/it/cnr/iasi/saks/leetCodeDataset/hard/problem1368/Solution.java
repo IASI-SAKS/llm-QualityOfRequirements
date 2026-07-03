@@ -13,7 +13,7 @@ import java.util.Arrays;
 import java.util.Deque;
 
 public class Solution {
-    public int minCost(int[][] grid) {
+    public int minCost(int[][] grid) { // Focal Method
         int m=grid.length;
         int n=grid[0].length;
         int[][] minCost=new int[m][n];

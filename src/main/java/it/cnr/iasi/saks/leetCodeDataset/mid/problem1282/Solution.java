@@ -14,7 +14,7 @@ import java.util.HashMap;
 import java.util.List;
 
 public class Solution {
-    public List<List<Integer>> groupThePeople(int[] groupSizes) {
+    public List<List<Integer>> groupThePeople(int[] groupSizes) { // Focal Method
         HashMap<Integer, List<Integer>> temp_group = new HashMap<>();
         List<List<Integer>> result = new ArrayList<>();
         

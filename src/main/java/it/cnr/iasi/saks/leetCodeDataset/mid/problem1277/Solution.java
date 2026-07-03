@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1277;
 public class Solution {
-    public int countSquares(int[][] matrix) {
+    public int countSquares(int[][] matrix) { // Focal Method
         // Get dimensions of the matrix
         int n = matrix.length;    // number of rows
         int m = matrix[0].length; // number of columns

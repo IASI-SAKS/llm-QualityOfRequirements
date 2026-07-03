@@ -1,7 +1,7 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1409;
 public class Solution {
 //time - O(n * log(m+n)), space - O(m+n)
-    public int[] processQueries(int[] queries, int m) {
+    public int[] processQueries(int[] queries, int m) { // Focal Method
         int n = queries.length;
         int[] ans = new int[n];
         int[] indexes = new int[m + 1];

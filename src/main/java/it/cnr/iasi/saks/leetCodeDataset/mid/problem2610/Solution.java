@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 public class Solution {
-    public List<List<Integer>> findMatrix(int[] v) {
+    public List<List<Integer>> findMatrix(int[] v) { // Focal Method
         Map<Integer, Integer> um = new HashMap<>();
         for (int i : v) {
             um.put(i, um.getOrDefault(i, 0) + 1);

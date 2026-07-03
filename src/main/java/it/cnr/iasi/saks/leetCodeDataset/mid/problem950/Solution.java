@@ -13,7 +13,7 @@ import java.util.Deque;
 import java.util.LinkedList;
 
 public class Solution {
-    public int[] deckRevealedIncreasing(int[] deck) {
+    public int[] deckRevealedIncreasing(int[] deck) { // Focal Method
         Arrays.sort(deck);
         Deque<Integer> deque = new LinkedList<>();
         for (int i = deck.length - 1; i >= 0; --i) {

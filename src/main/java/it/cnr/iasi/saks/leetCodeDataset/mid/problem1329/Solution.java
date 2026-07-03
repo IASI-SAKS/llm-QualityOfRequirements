@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.PriorityQueue;
 
 public class Solution {
-    public int[][] diagonalSort(int[][] A) {
+    public int[][] diagonalSort(int[][] A) { // Focal Method
         int m = A.length, n = A[0].length;
         HashMap<Integer, PriorityQueue<Integer>> d = new HashMap<>();
         for (int i = 0; i < m; ++i) {

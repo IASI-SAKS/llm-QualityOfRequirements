@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.hard.problem1255;
 public class Solution {
-    public int maxScoreWords(String[] words, char[] letters, int[] score) {
+    public int maxScoreWords(String[] words, char[] letters, int[] score) { // Focal Method
         if (words == null || words.length == 0 || letters == null || letters.length == 0 || score == null || score.length == 0) return 0;
         int[] count = new int[score.length];
         for (char ch : letters) {
@@ -9,7 +9,7 @@ public class Solution {
         int res = backtrack(words, count, score, 0);
         return res;
     }
-    int backtrack(String[] words, int[] count, int[] score, int index) {
+    private int backtrack(String[] words, int[] count, int[] score, int index) {
         int max = 0;
         for (int i = index; i < words.length; i++) {
             int res = 0;

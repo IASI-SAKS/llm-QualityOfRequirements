@@ -2,7 +2,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem807;
 import java.util.stream.IntStream;
 
 public class Solution {
-    public int maxIncreaseKeepingSkyline(int[][] grid) {
+    public int maxIncreaseKeepingSkyline(int[][] grid) { // Focal Method
         int n = grid.length;
 
         // Find the maximum elements in each row and column efficiently using streams

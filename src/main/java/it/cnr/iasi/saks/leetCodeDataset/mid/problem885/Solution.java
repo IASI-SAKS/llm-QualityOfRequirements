@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem885;
 public class Solution {
-    public int[][] spiralMatrixIII(int rows, int cols, int rStart, int cStart) {
+    public int[][] spiralMatrixIII(int rows, int cols, int rStart, int cStart) { // Focal Method
         int[][] directions = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}}; // East, South, West, North
         int[][] result = new int[rows * cols][2];
         int steps = 0, d = 0, len = 0;

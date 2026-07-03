@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1605;
 public class Solution {
-    public int[][] restoreMatrix(int[] rowSum, int[] colSum) {
+    public int[][] restoreMatrix(int[] rowSum, int[] colSum) { // Focal Method
         int rows = rowSum.length;
         int cols = colSum.length;
         int cur_row = 0, cur_col = 0;

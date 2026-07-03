@@ -6,7 +6,7 @@ Class Fixed
 **/
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1123;
 public class Solution {
-	public TreeNode lcaDeepestLeaves(TreeNode root) {
+	public TreeNode lcaDeepestLeaves(TreeNode root) { // Focal Method
 		if(root == null){
 			return null;
 		}

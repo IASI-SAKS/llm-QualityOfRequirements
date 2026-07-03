@@ -13,7 +13,7 @@ import java.util.LinkedList;
 // 2 ms. 74.36%
 public class Solution {
     private static final int[][] dir = {{-1, 0}, {0, -1}, {0, 0}, {0, 1}, {1, 0}};
-    public int minFlips(int[][] mat) {
+    public int minFlips(int[][] mat) { // Focal Method
         int m = mat.length, n = mat[0].length, start = 0;
         for(int i = 0; i < m; i++) {
             for(int j = 0; j < n; j++) {

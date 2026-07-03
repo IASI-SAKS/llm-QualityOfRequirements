@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1641;
 public class Solution {
-    public int countVowelStrings(int n) {
+    public int countVowelStrings(int n) { // Focal Method
         int a = 1;
         int e = 1;
         int i = 1;

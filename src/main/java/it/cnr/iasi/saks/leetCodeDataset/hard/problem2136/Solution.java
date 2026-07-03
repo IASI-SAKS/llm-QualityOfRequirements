@@ -9,7 +9,7 @@ package it.cnr.iasi.saks.leetCodeDataset.hard.problem2136;
 import java.util.Arrays;
 
 public class Solution {
-    public int earliestFullBloom(int[] plantTime, int[] growTime) {
+    public int earliestFullBloom(int[] plantTime, int[] growTime) { // Focal Method
         int n = plantTime.length;
         Pair[] flowerTime = new Pair[n];
         for (int i = 0; i < n; i++) {

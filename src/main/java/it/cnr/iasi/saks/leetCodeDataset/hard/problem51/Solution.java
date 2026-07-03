@@ -21,7 +21,7 @@ public class Solution {
     private Set<Integer> diag1 = new HashSet<Integer>();
     private Set<Integer> diag2 = new HashSet<Integer>();
     
-    public List<List<String>> solveNQueens(int n) {
+    public List<List<String>> solveNQueens(int n) { // Focal Method
         List<List<String>> res = new ArrayList<List<String>>();
         dfs(res,new ArrayList<String>(), 0, n);
         return res;

@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.hard.problem1611;
 public class Solution {
-    public int minimumOneBitOperations(int n) {
+    public int minimumOneBitOperations(int n) { // Focal Method
         int ans = 0, f = 0;
         
         for (int i = 31; i >= 0; i--) {

@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2161;
 public class Solution {
-    public int[] pivotArray(int[] nums, int pivot) {
+    public int[] pivotArray(int[] nums, int pivot) { // Focal Method
         int n = nums.length;
         int[] less = new int[n], high = new int[n], result = new int[n];
         int count = 0, j = 0, k = 0;

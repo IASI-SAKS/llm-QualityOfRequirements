@@ -3,7 +3,7 @@ public class Solution {
     static {
         for (int i = 0; i < 300; i++) countPoints(new int[0][0],new int[0][0]);
     }
-    public static int[] countPoints(int[][] points, int[][] queries) {
+    public static int[] countPoints(int[][] points, int[][] queries) { // Focal Method
         int[] res = new int[queries.length];
 
         for(int i = 0; i < queries.length; i++){

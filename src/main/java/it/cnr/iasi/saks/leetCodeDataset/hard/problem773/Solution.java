@@ -15,7 +15,7 @@ import java.util.Queue;
 import java.util.Set;
 
 public class Solution {
-    public int slidingPuzzle(int[][] board) {
+    public int slidingPuzzle(int[][] board) { // Focal Method
         // Directions for possible swaps based on '0' position
         int[][] dir = {{1, 3}, {0, 2, 4}, {1, 5}, {0, 4}, {1, 3, 5}, {2, 4}};
         String target = "123450";

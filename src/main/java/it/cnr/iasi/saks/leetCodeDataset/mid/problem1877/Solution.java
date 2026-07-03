@@ -9,7 +9,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem1877;
 import java.util.Arrays;
 
 public class Solution {
-    public int minPairSum(int[] nums) {
+    public int minPairSum(int[] nums) { // Focal Method
        // Step 1: Sort the array in ascending order
         Arrays.sort(nums);
 

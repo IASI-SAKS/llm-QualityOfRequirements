@@ -27,7 +27,7 @@ public class Solution {
         return result;
     }
 
-    public int matrixScore(int[][] grid) {
+    public int matrixScore(int[][] grid) { // Focal Method
         int nRows = grid.length, nCols = grid[0].length;
 
         // Ensuring the first column has all 1s

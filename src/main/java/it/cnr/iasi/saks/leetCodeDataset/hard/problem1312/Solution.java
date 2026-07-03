@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.hard.problem1312;
 public class Solution {
-    public int minInsertions(String s) {
+    public int minInsertions(String s) { // Focal Method
         int n = s.length();
         int[] dp = new int[n];
         for (int i = n - 2; i >= 0; i--) {

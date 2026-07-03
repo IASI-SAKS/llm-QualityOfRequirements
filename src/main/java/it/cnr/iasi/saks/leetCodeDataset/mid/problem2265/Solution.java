@@ -8,7 +8,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem2265;
 
 public class Solution {
     int res = 0;
-    public int averageOfSubtree(TreeNode root) {
+    public int averageOfSubtree(TreeNode root) { // Focal Method
         dfs(root);
         return res;
     }

@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2785;
 public class Solution {
-    public String sortVowels(String s) {
+    public String sortVowels(String s) { // Focal Method
         int[] vowelCount = new int[11];
         int[] countIndexMap = new int[128];
         char[] result = s.toCharArray();

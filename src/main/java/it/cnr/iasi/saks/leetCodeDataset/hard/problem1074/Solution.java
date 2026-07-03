@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Solution {
-    public int numSubmatrixSumTarget(int[][] matrix, int target) {
+    public int numSubmatrixSumTarget(int[][] matrix, int target) { // Focal Method
         int count = 0;
         int line = matrix.length;
         int column = matrix[0].length + 1;

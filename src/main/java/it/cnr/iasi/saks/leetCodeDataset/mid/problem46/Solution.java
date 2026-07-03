@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-    public List<List<Integer>> permute(int[] nums) {
+    public List<List<Integer>> permute(int[] nums) { // Focal Method
         List<List<Integer>> res = new ArrayList<>();
         if (nums.length == 1) {
             List<Integer> singleList = new ArrayList<>();

@@ -10,7 +10,7 @@ public class Solution {
    private int maxLevel = 0;
     private int sum = 0;
     
-    public int deepestLeavesSum(TreeNode root) {
+    public int deepestLeavesSum(TreeNode root) { // Focal Method
         if(root == null) return 0;
         calculateSumAtLevel(root,0);
         return sum;
