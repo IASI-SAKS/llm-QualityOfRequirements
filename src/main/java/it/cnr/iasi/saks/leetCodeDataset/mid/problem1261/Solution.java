@@ -26,7 +26,7 @@ public class Solution {
         recover(node.right, 2 * val + 2);
     }
 
-    public boolean find(int target) {
+    public boolean find(int target) { // Focal Method
         return values.contains(target);
     }
 }

@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2482;
 public class Solution {
-    public int[][] onesMinusZeros(int[][] grid) {
+    public int[][] onesMinusZeros(int[][] grid) { // Focal Method
         int m = grid.length, n = grid[0].length;
         int[] onesRow = new int[m];
         int[] onesCol = new int[n];

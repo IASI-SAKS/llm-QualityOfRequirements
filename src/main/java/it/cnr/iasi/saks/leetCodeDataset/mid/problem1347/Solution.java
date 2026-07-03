@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Solution {
-    public int minSteps(String s, String t) {
+    public int minSteps(String s, String t) { // Focal Method
         Map<Character, Integer> smp = new HashMap<>();
         Map<Character, Integer> tmp = new HashMap<>();
         int cnt = 0;

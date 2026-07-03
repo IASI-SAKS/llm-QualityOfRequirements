@@ -17,7 +17,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem1669;
  * }
  */
 public class Solution {
-    public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {
+    public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) { // Focal Method
         ListNode an=null;
         ListNode temp=list2;
         while(temp.next!=null){

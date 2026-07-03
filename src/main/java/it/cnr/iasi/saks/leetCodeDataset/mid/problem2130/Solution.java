@@ -10,7 +10,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem2130;
 import java.util.ArrayList;
 
 public class Solution {
-    public int pairSum(ListNode head) {
+    public int pairSum(ListNode head) { // Focal Method
         ArrayList<Integer> ll = new ArrayList<>();
         ListNode temp = head;
         while(temp!=null){

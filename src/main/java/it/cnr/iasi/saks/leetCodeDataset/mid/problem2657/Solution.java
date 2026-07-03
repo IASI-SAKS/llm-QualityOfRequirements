@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2657;
 public class Solution {
-    public int[] findThePrefixCommonArray(int[] A, int[] B) {
+    public int[] findThePrefixCommonArray(int[] A, int[] B) { // Focal Method
         int n=A.length;
         int[] res=new int[n];
         int[] cnt=new int[n+1];
@@ -14,7 +14,7 @@ public class Solution {
         return res;
     }
 
-    int checkCnt(int[] arr, int n){
+    private int checkCnt(int[] arr, int n){
         int cnt=0;
         for(int i=1; i<=n; i++){
             if(arr[i]==2) cnt++;

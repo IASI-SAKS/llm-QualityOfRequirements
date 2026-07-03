@@ -15,7 +15,7 @@ public class Solution {
         return a;
     }
     
-    public ListNode insertGreatestCommonDivisors(ListNode head) {
+    public ListNode insertGreatestCommonDivisors(ListNode head) { // Focal Method
         ListNode curNode = head;
         while(curNode.next != null) {
             int gcd = gcd(curNode.val, curNode.next.val);

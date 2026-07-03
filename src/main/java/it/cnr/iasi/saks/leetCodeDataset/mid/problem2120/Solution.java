@@ -15,7 +15,7 @@ public class Solution {
         else
             return 0;
     }
-    public int[] executeInstructions(int n, int[] pos, String s) {
+    public int[] executeInstructions(int n, int[] pos, String s) { // Focal Method
         
         int i,j,len=s.length();
         int ans[]=new int[len];

@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Stack;
 
 public class Solution {
-    public List<Integer> getAllElements(TreeNode root1, TreeNode root2) {
+    public List<Integer> getAllElements(TreeNode root1, TreeNode root2) { // Focal Method
         Stack<TreeNode> st1 = new Stack<>();
         Stack<TreeNode> st2 = new Stack<>();
         

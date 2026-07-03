@@ -13,7 +13,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class Solution {
-    public List<Boolean> checkArithmeticSubarrays(int[] nums, int[] l, int[] r) {
+    public List<Boolean> checkArithmeticSubarrays(int[] nums, int[] l, int[] r) { // Focal Method
         List<Boolean> result = new ArrayList<>();
         for (int i = 0; i < l.length; ++i) {
             int[] sub = Arrays.copyOfRange(nums, l[i], r[i] + 1);

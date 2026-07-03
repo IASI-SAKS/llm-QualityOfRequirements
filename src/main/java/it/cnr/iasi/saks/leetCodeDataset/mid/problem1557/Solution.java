@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-  public List<Integer> findSmallestSetOfVertices(int n, List<List<Integer>> edges) {
+  public List<Integer> findSmallestSetOfVertices(int n, List<List<Integer>> edges) { // Focal Method
         List<Integer> res = new ArrayList<>();
         int[] seen = new int[n];
         for (List<Integer> e: edges)

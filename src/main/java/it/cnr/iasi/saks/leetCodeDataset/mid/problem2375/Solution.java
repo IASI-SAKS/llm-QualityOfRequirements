@@ -1,7 +1,7 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2375;
 
 public class Solution {
-    public String smallestNumber(String s) {
+    public String smallestNumber(String s) { // Focal Method
         StringBuilder res = new StringBuilder(), stack = new StringBuilder();
         for (int i = 0; i <= s.length(); i++) {
             stack.append((char)('1' + i));

@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 
 public class Solution {
-public int[] findingUsersActiveMinutes(int[][] logs, int k) {
+public int[] findingUsersActiveMinutes(int[][] logs, int k) { // Focal Method
         int[] result=new int[k];
         HashMap<Integer,HashSet<Integer>> map=new HashMap<>();
         

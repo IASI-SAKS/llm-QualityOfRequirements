@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1442;
 public class Solution {
-    public int countTriplets(int[] arr) {
+    public int countTriplets(int[] arr) { // Focal Method
         int count = 0;
         int n = arr.length;
         

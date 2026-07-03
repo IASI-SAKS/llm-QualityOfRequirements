@@ -7,7 +7,7 @@ Class Fixed
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2181;
 public class Solution {
 
-    public ListNode mergeNodes(ListNode head) {
+    public ListNode mergeNodes(ListNode head) { // Focal Method
         // Initialize a sentinel/dummy node with the first non-zero value.
         ListNode modify = head.next;
         ListNode nextSum = modify;

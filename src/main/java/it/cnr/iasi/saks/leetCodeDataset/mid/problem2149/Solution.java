@@ -2,7 +2,7 @@ package it.cnr.iasi.saks.leetCodeDataset.mid.problem2149;
 import java.util.*;
 
 public class Solution {
-    public int[] rearrangeArray(int[] nums) {
+    public int[] rearrangeArray(int[] nums) { // Focal Method
         List<Integer> v1 = new ArrayList<>();
         List<Integer> v2 = new ArrayList<>();
         List<Integer> ans = new ArrayList<>();

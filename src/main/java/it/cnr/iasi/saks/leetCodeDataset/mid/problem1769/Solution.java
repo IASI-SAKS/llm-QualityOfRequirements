@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1769;
 public class Solution {
-    public int[] minOperations(String boxes) {
+    public int[] minOperations(String boxes) { // Focal Method
         int n = boxes.length();
         int[] distances = new int[n];
 

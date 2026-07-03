@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1829;
 public class Solution {
-    public int[] getMaximumXor(int[] nums, int maximumBit) {
+    public int[] getMaximumXor(int[] nums, int maximumBit) { // Focal Method
         int xor = 0, n = nums.length;
         int max = (1 << maximumBit) - 1;
         int res[] = new int[n];

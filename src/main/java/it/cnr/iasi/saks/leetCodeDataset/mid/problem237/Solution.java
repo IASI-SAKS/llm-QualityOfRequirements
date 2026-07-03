@@ -6,7 +6,7 @@ Class Fixed
 **/
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem237;
 public class Solution {
-    public void deleteNode(ListNode node) {
+    public void deleteNode(ListNode node) { // Focal Method
         node.val = node.next.val;
         node.next = node.next.next;
     }

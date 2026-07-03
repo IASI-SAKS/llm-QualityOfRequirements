@@ -1,7 +1,7 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1861;
 
 public class Solution {
-public char[][] rotateTheBox(char[][] box) {
+public char[][] rotateTheBox(char[][] box) { // Focal Method
     int m = box.length, n = box[0].length;
     char [][] res = new char[n][m];
     for (int i = 0; i < m; ++i)

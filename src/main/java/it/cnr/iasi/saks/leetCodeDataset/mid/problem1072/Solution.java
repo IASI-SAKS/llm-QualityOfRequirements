@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Solution {
-    public int maxEqualRowsAfterFlips(int[][] matrix) {
+    public int maxEqualRowsAfterFlips(int[][] matrix) { // Focal Method
         int n = matrix.length;
         int m = matrix[0].length;
         Map<Integer, Integer> map = new HashMap<>();

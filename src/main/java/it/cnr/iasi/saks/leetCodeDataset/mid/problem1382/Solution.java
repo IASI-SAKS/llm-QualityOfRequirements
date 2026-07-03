@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-    public TreeNode balanceBST(TreeNode root) {
+    public TreeNode balanceBST(TreeNode root) { // Focal Method
         List<Integer> sortedElements = new ArrayList<>();
         inOrderTraversal(root, sortedElements);
         return buildBalancedBST(sortedElements, 0, sortedElements.size() - 1);

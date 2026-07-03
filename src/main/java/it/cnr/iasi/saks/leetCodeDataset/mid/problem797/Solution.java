@@ -13,7 +13,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Solution {
-    public List<List<Integer>> allPathsSourceTarget(int[][] graph) {
+    public List<List<Integer>> allPathsSourceTarget(int[][] graph) { // Focal Method
         List<List<Integer>> ans = new LinkedList();
         List<Integer> current = new ArrayList();
         current.add(0);

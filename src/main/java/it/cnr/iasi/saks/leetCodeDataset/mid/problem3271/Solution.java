@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem3271;
 public class Solution {
-    public String stringHash(String s, int k) {
+    public String stringHash(String s, int k) { // Focal Method
         int n = s.length();
         int d = (n/k);
         StringBuilder str = new StringBuilder();

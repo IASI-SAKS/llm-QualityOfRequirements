@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2405;
 public class Solution {
-    public int partitionString(String s) {
+    public int partitionString(String s) { // Focal Method
         int[] last_pos = new int[26];
         int partitions = 0;
         int last_end = 0;

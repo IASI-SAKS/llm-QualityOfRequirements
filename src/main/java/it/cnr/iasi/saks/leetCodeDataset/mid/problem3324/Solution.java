@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-    public List<String> stringSequence(String target) {
+    public List<String> stringSequence(String target) { // Focal Method
         List<String> result = new ArrayList<>();
         StringBuilder screen = new StringBuilder();
         

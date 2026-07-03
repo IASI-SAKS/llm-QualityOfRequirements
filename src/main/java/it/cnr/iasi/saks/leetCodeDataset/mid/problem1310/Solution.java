@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1310;
 public class Solution {
-    public int[] xorQueries(int[] arr, int[][] queries) {
+    public int[] xorQueries(int[] arr, int[][] queries) { // Focal Method
 
         int[] ans = new int[queries.length];
         int[] prefix = new int[arr.length];

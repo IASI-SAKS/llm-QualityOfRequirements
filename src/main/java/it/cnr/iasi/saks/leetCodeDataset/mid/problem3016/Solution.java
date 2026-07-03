@@ -11,7 +11,7 @@ import java.util.Arrays;
 import java.util.Collections;
 
 public class Solution {
-    public int minimumPushes(String word) {
+    public int minimumPushes(String word) { // Focal Method
         int[] letterFrequency = new int[26];
         for (char c : word.toCharArray()) {
             letterFrequency[c - 'a']++;

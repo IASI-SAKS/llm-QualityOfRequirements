@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 public class Solution {
-    public List<Integer> partitionLabels(String s) {
+    public List<Integer> partitionLabels(String s) { // Focal Method
         Map<Character, Integer> lastOccurrence = new HashMap<>();
         for (int i = 0; i < s.length(); i++) {
             lastOccurrence.put(s.charAt(i), i);

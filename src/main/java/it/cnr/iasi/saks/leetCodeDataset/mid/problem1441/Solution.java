@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Solution {
-    public List<String> buildArray(int[] target, int n) {
+    public List<String> buildArray(int[] target, int n) { // Focal Method
         List<String> operations = new ArrayList<>();
         int currentIndex = 0;
 

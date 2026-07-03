@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.hard.problem1579;
 public class Solution {
-    public int maxNumEdgesToRemove(int n, int[][] edges) {
+    public int maxNumEdgesToRemove(int n, int[][] edges) { // Focal Method
         UnionFind alice = new UnionFind(n);
         UnionFind bob = new UnionFind(n);
 

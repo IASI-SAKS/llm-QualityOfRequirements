@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1079;
 public class Solution {
-    public int numTilePossibilities(String tiles) {
+    public int numTilePossibilities(String tiles) { // Focal Method
         int[] count = new int[26];
         for (char c : tiles.toCharArray())
             count[c - 'A']++;

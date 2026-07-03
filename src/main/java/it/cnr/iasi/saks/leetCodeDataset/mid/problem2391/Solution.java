@@ -1,7 +1,7 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem2391;
 
 public class Solution {
-    public int garbageCollection(String[] garbage, int[] travel) {
+    public int garbageCollection(String[] garbage, int[] travel) { // Focal Method
         int last[] = new int[128], res = 0;
         for (int i = 0; i < garbage.length; ++i) {
             res += garbage[i].length();

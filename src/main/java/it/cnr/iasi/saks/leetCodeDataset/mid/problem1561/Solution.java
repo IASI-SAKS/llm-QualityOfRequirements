@@ -1,6 +1,6 @@
 package it.cnr.iasi.saks.leetCodeDataset.mid.problem1561;
 public class Solution {
-    public int maxCoins(int[] piles) {
+    public int maxCoins(int[] piles) { // Focal Method
         int max = 0;
         int n = piles.length;
 

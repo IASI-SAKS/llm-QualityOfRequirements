@@ -30,7 +30,7 @@ public class Solution {
         lines = new TreeMap<>();
     }
     
-    public int book(int start, int end) {
+    public int book(int start, int end) { // Focal Method
         // new event starts here -> increase by 1
         lines.put(start, lines.getOrDefault(start, 0) + 1);
         // the event ends here -> decrease by 1
