@@ -9,3 +9,5 @@ Up to now these are the classes:
 
 
 Focal Methods are identified by the comment "// Focal Method" at the end of the line the method is declared
+
+In the prompts remember to explicitly report the LLM that the target class (i.e., the class under test) is supposed to be called "Solution"
